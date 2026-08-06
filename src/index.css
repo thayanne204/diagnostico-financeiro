@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');
+
+@theme {
+  --color-paper: #F6F7F3;
+  --color-paper-raised: #FFFFFF;
+  --color-ink: #16231F;
+  --color-ink-soft: #4B5A54;
+  --color-primary: #1F4B43;
+  --color-primary-light: #DCEAE5;
+  --color-gold: #B08D2B;
+  --color-gold-light: #F2E9D2;
+  --color-saudavel: #2F7A4F;
+  --color-saudavel-light: #E4F1E9;
+  --color-atencao: #C97E1D;
+  --color-atencao-light: #FBEEDD;
+  --color-critica: #A6402F;
+  --color-critica-light: #F7E4E0;
+  --color-line: #DEE1D7;
+
+  --font-display: 'Newsreader', serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
